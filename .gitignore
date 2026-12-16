@@ -1,0 +1,10 @@
+mp_env/
+venv/
+.venv/
+__pycache__/
+*.pyc
+.vscode/
+build/
+dist/
+*.exe
+*.spec
